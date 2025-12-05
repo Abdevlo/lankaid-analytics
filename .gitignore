@@ -1,0 +1,30 @@
+  # SBT
+  target/
+  project/target/
+  .bsp/
+
+  # IDE
+  .idea/
+  .vscode/
+  *.iml
+
+  # Logs
+  logs/
+  *.log
+
+  # OS
+  .DS_Store
+  Thumbs.db
+
+  # Spark
+  spark-warehouse/
+  derby.log
+  metastore_db/
+
+  # Checkpoints
+  /tmp/
+  *.tmp
+
+  # Environment
+  .env
+  local.conf
